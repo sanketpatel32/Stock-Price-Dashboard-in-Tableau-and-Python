@@ -26,7 +26,7 @@
       <connection class='federated'>
         <named-connections>
           <named-connection caption='MarksData' name='textscan.1vd07uy1mfdkom1475vaw0jo6625'>
-            <connection class='textscan' directory='C:/Users/sanpa/OneDrive/Desktop/New folder' filename='MarksData.csv' password='' server='' />
+            <connection class='textscan' directory='.' filename='MarksData.csv' password='' server='' />
           </named-connection>
         </named-connections>
         <_.fcp.ObjectModelEncapsulateLegacy.false...relation connection='textscan.1vd07uy1mfdkom1475vaw0jo6625' name='MarksData.csv' table='[MarksData#csv]' type='table'>
@@ -38,7 +38,7 @@
             <column datatype='real' name='Close' ordinal='4' />
             <column datatype='integer' name='Volume' ordinal='5' />
             <column datatype='real' name='Dividends' ordinal='6' />
-            <column datatype='integer' name='Stock Splits' ordinal='7' />
+            <column datatype='real' name='Stock Splits' ordinal='7' />
           </columns>
         </_.fcp.ObjectModelEncapsulateLegacy.false...relation>
         <_.fcp.ObjectModelEncapsulateLegacy.true...relation connection='textscan.1vd07uy1mfdkom1475vaw0jo6625' name='MarksData.csv' table='[MarksData#csv]' type='table'>
@@ -50,7 +50,7 @@
             <column datatype='real' name='Close' ordinal='4' />
             <column datatype='integer' name='Volume' ordinal='5' />
             <column datatype='real' name='Dividends' ordinal='6' />
-            <column datatype='integer' name='Stock Splits' ordinal='7' />
+            <column datatype='real' name='Stock Splits' ordinal='7' />
           </columns>
         </_.fcp.ObjectModelEncapsulateLegacy.true...relation>
         <metadata-records>
@@ -156,12 +156,12 @@
           </metadata-record>
           <metadata-record class='column'>
             <remote-name>Stock Splits</remote-name>
-            <remote-type>20</remote-type>
+            <remote-type>5</remote-type>
             <local-name>[Stock Splits]</local-name>
             <parent-name>[MarksData.csv]</parent-name>
             <remote-alias>Stock Splits</remote-alias>
             <ordinal>7</ordinal>
-            <local-type>integer</local-type>
+            <local-type>real</local-type>
             <aggregation>Sum</aggregation>
             <contains-null>true</contains-null>
             <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[MarksData.csv_1C8D32FFF39C47DA8BE4C8B08680F6CB]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
@@ -236,7 +236,7 @@
                   <column datatype='real' name='Close' ordinal='4' />
                   <column datatype='integer' name='Volume' ordinal='5' />
                   <column datatype='real' name='Dividends' ordinal='6' />
-                  <column datatype='integer' name='Stock Splits' ordinal='7' />
+                  <column datatype='real' name='Stock Splits' ordinal='7' />
                 </columns>
               </relation>
             </properties>
